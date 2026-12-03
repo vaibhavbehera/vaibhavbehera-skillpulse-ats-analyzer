@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body { width: 340px; font-family: system-ui, sans-serif; padding: 14px; color: #1e293b; }
+    .upload-box { margin-bottom: 12px; padding: 8px; background: #f1f5f9; border-radius: 6px; font-size: 12px; }
+    .upload-row { display: flex; gap: 6px; align-items: center; margin-top: 6px; }
+    input[type="file"] { font-size: 11px; width: 210px; }
+    button { padding: 9px 12px; background: #2563eb; color: white; border: none; border-radius: 6px; font-weight: 600; cursor: pointer; }
+    button:hover { background: #1d4ed8; }
+    #scanBtn { width: 100%; }
+    #uploadBtn { padding: 6px 10px; background: #475569; font-size: 11px; }
+    .score-box { margin-top: 14px; padding: 12px; background: #f8fafc; border-radius: 8px; border: 1px solid #e2e8f0; display: none; }
+    .score { font-size: 28px; font-weight: 700; color: #0f172a; }
+    .tag { display: inline-block; padding: 3px 8px; margin: 3px; border-radius: 12px; font-size: 12px; }
+    .match { background: #dcfce7; color: #166534; }
+    .miss { background: #fee2e2; color: #991b1b; }
+    h4 { margin: 10px 0 4px; font-size: 12px; text-transform: uppercase; color: #64748b; }
+  </style>
+</head>
+<body>
+  <div class="upload-box">
+    <div id="resumeInfo">Active Resume: Checking...</div>
+    <div class="upload-row">
+      <input type="file" id="pdfInput" accept=".pdf" />
+      <button id="uploadBtn">Upload PDF</button>
+    </div>
+  </div>
+
+  <button id="scanBtn">Analyze Current Job Page</button>
+  <div id="status" style="margin-top:8px; font-size:12px; color:#64748b;"></div>
+
+  <div id="results" class="score-box">
+    <div class="score" id="finalScore">--%</div>
+    <div style="font-size:12px; color:#475569;" id="subScores"></div>
+    <h4>Matched Skills</h4>
+    <div id="matchedList"></div>
+    <h4>Missing Skills (Add to Resume)</h4>
+    <div id="missingList"></div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

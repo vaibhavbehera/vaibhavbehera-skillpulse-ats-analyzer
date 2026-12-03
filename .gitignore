@@ -1,0 +1,10 @@
+backend/resume.pdf
+backend/resume.txt
+backend/jobs.duckdb
+backend/*.duckdb.wal
+
+venv/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store

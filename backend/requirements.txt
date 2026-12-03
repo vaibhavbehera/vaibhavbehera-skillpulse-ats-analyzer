@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sentence-transformers
+duckdb
+pydantic
+numpy
+streamlit
+pypdf
+python-multipart
